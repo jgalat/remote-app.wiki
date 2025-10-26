@@ -36,3 +36,16 @@ https://remote.jg.ar/transmission/rpc
 ```
 
 The next fields are for adding the username and password we specified.
+
+
+### Support for User-Installed Root CAs (Android)
+
+The application supports secure connections using certificates signed by a user-managed Certificate Authority (CA). To ensure compatibility, the following conditions must be met:
+
+Requirements
+
+- The Root CA must be installed on the Android device as a trusted CA certificate.
+- The server certificate must be signed by the installed Root CA (not self-signed in isolation).
+- The server certificate must include Subject Alternative Name (SAN) entries that match the exact hostname or IP address used by the application when connecting.
+
+If these conditions are satisfied, the application will successfully establish a trusted HTTPS connection using the user-provided certificate infrastructure.
