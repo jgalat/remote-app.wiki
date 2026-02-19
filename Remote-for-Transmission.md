@@ -1,51 +1,61 @@
-**Remote for Transmission** React Native application client to remotely control a [Transmission BitTorrent client](https://transmissionbt.com/) instance.
+# Remote for Transmission
 
 ## Installation
 
 ### Google Play
 
-The app can be downloaded from the [Google Play Store](https://play.google.com/store/apps/details?id=ar.jg.remote).
+The app is available on the [Google Play Store](https://play.google.com/store/apps/details?id=ar.jg.remote).
 
-### Source
+### Building from source
 
-After installing all dependencies, a development app can be built from the source code.
+Clone the repository and build a development version:
 
 ```bash
+git clone https://github.com/jgalat/remote-app.git
+cd remote-app
+npm install
 npm run build:android:development
 ```
 
-## Configuration
+## Connecting to your server
 
-Once finished installing the app on a device and having configured a Transmission daemon instance, we can configure the app to connect to it.
+After installing the app, you need to configure a connection to your Transmission instance. Go to **Settings** and tap **Add Server**.
 
-Go to **Settings->Connection**. There we need to fill up the fields according to our instance.
+### Connection fields
 
-For the RPC URL we need to specify the valid URL with the path provided by Transmission.
- 
-```
-[protocol]://[ip or domain][:port]/[path to RPC]
-```
-e.g.
+| Field | Description | Default |
+|---|---|---|
+| **NAME** | A display name for this server (max 16 characters) | _(required)_ |
+| **HOST / IP ADDRESS** | Hostname, domain, or IP address of the machine running Transmission | _(required)_ |
+| **PORT** | RPC port | `9091` |
+| **PATH** | Path to the RPC endpoint | `/transmission/rpc` |
+| **USE SSL/HTTPS** | Enable for HTTPS connections. When toggled on, the port field is cleared (use 443 or your custom HTTPS port) | Off |
+| **AUTHENTICATION** | Enable if your Transmission instance requires a username and password | Off |
+| **USERNAME** | RPC username | _(visible when authentication is enabled)_ |
+| **PASSWORD** | RPC password | _(visible when authentication is enabled)_ |
 
-```
-http://192.168.0.126:9091/transmission/rpc
+### Testing the connection
 
-or
+Tap **Test Connection** to verify your settings before saving. The test will report one of:
 
-https://remote.jg.ar/transmission/rpc
-```
+- **Connected** - The app successfully connected to Transmission
+- **HTTP Error** - The server returned an error status (check host, port, and path)
+- **Unexpected response** - The server responded but it does not appear to be a Transmission RPC endpoint (check the path)
+- **Transmission Error** - Connected to Transmission but it returned an error (check authentication credentials)
+- **Error** - Could not reach the server (check network connectivity, hostname, and port)
 
-The next fields are for adding the username and password we specified.
+See [[Troubleshooting]] for help resolving connection issues.
 
+### SSL with user-installed certificates
 
-### Support for User-Installed Root CAs (Android)
+The app supports HTTPS connections using certificates signed by a user-installed Certificate Authority (CA). Requirements:
 
-The application supports secure connections using certificates signed by a user-managed Certificate Authority (CA). To ensure compatibility, the following conditions must be met:
+- The root CA must be installed on the Android device as a trusted CA certificate
+- The server certificate must be signed by the installed root CA (not self-signed in isolation)
+- The server certificate must include Subject Alternative Name (SAN) entries matching the hostname or IP address used to connect
 
-Requirements
+## Next steps
 
-- The Root CA must be installed on the Android device as a trusted CA certificate.
-- The server certificate must be signed by the installed Root CA (not self-signed in isolation).
-- The server certificate must include Subject Alternative Name (SAN) entries that match the exact hostname or IP address used by the application when connecting.
-
-If these conditions are satisfied, the application will successfully establish a trusted HTTPS connection using the user-provided certificate infrastructure.
+- [[Adding Torrents]] - Learn how to add torrents
+- [[Server Configuration]] - Configure Transmission settings from the app
+- [[Pro]] - Unlock multi-server support and torrent search
