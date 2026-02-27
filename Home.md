@@ -31,3 +31,4 @@
 ### Help
 
 - [[Troubleshooting]] - Common issues and connection debugging
+- [[Billing]] - Billing issues and alternative payment methods
