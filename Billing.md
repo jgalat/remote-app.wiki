@@ -1,15 +1,15 @@
 # Billing
 
-I am aware of billing-related issues and am actively working on a solution.
+I am aware of billing-related issues on some regions.
 
 ## Google Play Store purchases
 
 Purchases made through the Google Play Store (in-app purchases) are tied to the Google account used at the time of purchase. This means the entitlement is managed entirely by Google and is linked to that specific account.
 
-## Alternative: App ID purchases
+## Alternative: USDC purchases
 
-I am working on an alternative way to grant entitlements directly through app IDs. This is still a work in progress.
+Pro licenses can also be purchased by sending 2 USDC on a supported chain. This is useful if you do not have access to the Google Play Store or prefer paying with crypto.
 
-If a purchase is made through this method, it will be tied to the app ID instead of a Google account. Because of this, the app ID must be stored securely. Losing it means losing access to the purchase, as there is no Google account to fall back on.
+See [[Buying a Pro License]] for full instructions.
 
-More details will be shared once the solution is ready.
+Purchases made this way are tied to your **App ID** instead of a Google account. If you paid with a connected wallet, your App ID can be recovered. If you paid from an exchange, the App ID cannot be recovered -- store it securely.

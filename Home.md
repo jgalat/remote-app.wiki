@@ -26,6 +26,7 @@
 ### Pro Features
 
 - [[Pro]] - Pro features and purchasing
+- [[Buying a Pro License]] - Purchasing pro with USDC
 - [[Multi-Server]] - Managing multiple Transmission servers
 
 ### Help
