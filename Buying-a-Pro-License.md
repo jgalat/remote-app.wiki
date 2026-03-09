@@ -22,7 +22,7 @@ Make sure to send **USDC** (not USDT or other tokens) on one of the supported ch
 
 This is the recommended option. It allows you to recover your App ID later if needed.
 
-1. Go to [https://remote.jg.ar/buy](https://remote.jg.ar/buy) and select the **Pay** tab.
+1. Go to [https://remote.jg.ar/buy](https://remote.jg.ar/buy) and select the **Pay with Wallet** tab.
 2. Connect your wallet (MetaMask or any injected wallet).
 3. Enter your **App ID** from the app.
 4. Select the **chain** you want to pay on.
@@ -53,7 +53,7 @@ If you do not have a browser wallet, you can send 2 USDC directly from an exchan
 1. Send **2 USDC** to the recipient address shown on the [buy page](https://remote.jg.ar/buy) on any supported chain.
 2. Wait for the transaction to be confirmed.
 3. Find the **transaction hash** in your exchange's withdrawal history or in a block explorer.
-4. Go to [https://remote.jg.ar/buy](https://remote.jg.ar/buy) and select the **Verify** tab.
+4. Go to [https://remote.jg.ar/buy](https://remote.jg.ar/buy) and select the **Pay from Exchange** tab.
 5. Enter your **App ID**, the **transaction hash**, and select the **chain**.
 6. Click **Verify & Activate**.
 7. In the app, go to **Settings > Pro** and tap **Restore purchase** to activate your pro features.
@@ -66,7 +66,7 @@ If you do not have a browser wallet, you can send 2 USDC directly from an exchan
 - **"Transaction failed"** -- The on-chain transaction reverted. Check the transaction on a block explorer.
 - **"No matching USDC transfer"** -- The transaction does not contain a USDC transfer to the correct recipient with at least 2 USDC. Verify the chain, token, and amount.
 - **"Transaction already used"** -- This transaction hash was already used to activate a license. Each transaction can only be used once.
-- **Activation failed after payment** -- If paying via wallet, use the **Retry activation** button. If paying via exchange, go to the **Verify** tab and submit the transaction hash manually.
+- **Activation failed after payment** -- If paying via wallet, use the **Retry activation** button. If paying via exchange, go to the **Pay from Exchange** tab and submit the transaction hash manually.
 
 ## Contact
 
