@@ -26,10 +26,9 @@
 ### Pro Features
 
 - [[Pro]] - Pro features and purchasing
-- [[Buying a Pro License]] - Purchasing pro with USDC
 - [[Multi-Server]] - Managing multiple Transmission servers
 
 ### Help
 
 - [[Troubleshooting]] - Common issues and connection debugging
-- [[Billing]] - Billing issues and alternative payment methods
+- [[Billing]] - Billing issues
