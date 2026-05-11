@@ -27,6 +27,7 @@
 
 - [[Pro]] - Pro features and purchasing
 - [[Multi-Server]] - Managing multiple Transmission servers
+- [[Local Engine|Local-Engine]] - Run an embedded libtorrent4j client on-device (beta)
 
 ### Help
 

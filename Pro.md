@@ -8,6 +8,7 @@ Remote for Transmission Pro unlocks additional features on top of the free versi
 |---|---|
 | **[[Multi-Server]]** | Connect to and manage multiple Transmission instances |
 | **[[Search]]** | Search for torrents using Jackett or Prowlarr integration |
+| **[[Local Engine\|Local-Engine]]** _(beta)_ | Run an embedded libtorrent4j BitTorrent client inside the app — no remote server required |
 | **Config Backup** | Back up and restore your app configuration |
 
 ## Purchasing
