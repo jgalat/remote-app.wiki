@@ -33,3 +33,4 @@
 
 - [[Troubleshooting]] - Common issues and connection debugging
 - [[Billing]] - Billing issues
+- [[Telegram Bot|Telegram-Bot]] - Buy Pro with crypto if Google Play is unavailable in your region
