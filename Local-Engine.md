@@ -15,7 +15,7 @@ Key properties:
 - **No network setup** — there is no host, port, path, or authentication to configure. The engine runs on the phone.
 - **One local server per device** — the type picker only offers "Local (libtorrent4j) — beta" when no local server exists yet (or when you are editing the existing one).
 - **Foreground service** — while the engine is running, Android shows a persistent notification (with a **Resume all** action) so the system does not kill the process when the app is backgrounded.
-- **App-scoped storage** — downloads land in the app's private/scoped Downloads directory. The app no longer requests `MANAGE_EXTERNAL_STORAGE`. To move completed files into your public Downloads, use **Export to Downloads** (see below).
+- **App-scoped storage** — downloads land in app-managed storage and are exposed read-only through Android's document provider. Completed files can be opened or shared directly, or copied into public Downloads.
 
 ## Enabling the Local Engine
 
@@ -79,6 +79,8 @@ Most actions in [[Torrent Details]] and the multi-select sheet behave identicall
 | Action | Behavior on Local |
 |---|---|
 | **Move** | Hidden — the engine writes to a fixed scoped directory; there is no other destination to choose. |
+| **Open** | Opens one completed local file with a compatible Android app without exporting it first. |
+| **Share** | Shares one completed local file through Android's system share sheet. |
 | **Export to Downloads** | **Local only.** Available on Android 10+ for a single torrent that is 100% complete. Copies every file in the torrent into the public `MediaStore.Downloads` collection (your phone's **Downloads** folder), preserving the folder structure. |
 | **Resume all** | Quick action in the foreground-service notification — resumes every paused torrent in one tap. |
 
@@ -92,7 +94,7 @@ When [[Settings#background-notifications|Background Notifications]] is on, compl
 - **One local server per device.**
 - **Android only.** The native engine ships only in the Pro build for Android.
 - **No alt-speed scheduling, no idle-seeding cutoff, no runtime PEX toggle** (see "Configuring the engine" above).
-- **Scoped storage.** Downloads are not directly visible from a desktop file manager over USB unless you **Export to Downloads** (Android 10+) or stop the engine and copy out the app data.
+- **Scoped storage.** Use **Open** or **Share** for individual files and **Export to Downloads** when another app needs a normal public copy.
 - **Battery and thermals.** Long-running peer-to-peer activity on a phone burns more battery than a desktop client. Granting "Ignore battery optimization" helps consistency but not consumption.
 
 ## Removing the local server

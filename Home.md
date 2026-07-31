@@ -1,36 +1,39 @@
-# Remote for Transmission
+# Remote — Torrent Manager
 
-**Remote for Transmission** is an Android application for remotely controlling a [Transmission](https://transmissionbt.com/) BitTorrent client instance.
+**Remote** is an Android torrent manager for your own [Transmission](https://transmissionbt.com/) and [qBittorrent](https://www.qbittorrent.org/) servers. Connections go directly from the app to the services you configure; a Remote account is not required.
+
+The app is still listed on Google Play as **Remote for Transmission** while the broader **Remote — Torrent Manager** name rolls out.
 
 ## Pages
 
-### Getting Started
+### Getting started
 
-- [[Transmission]] - Installing and configuring the Transmission daemon
-- [[Remote for Transmission]] - Installing the app and connecting to your server
+- [[Connection Setup|Remote-for-Transmission]] - Install Remote and connect a server
+- [[Transmission]] - Install and configure Transmission
+- [[qBittorrent]] - Install and configure qBittorrent Web UI
 
-### Using the App
+### Using the app
 
-- [[Adding Torrents]] - Adding torrents via magnet links, torrent files, and Android intents
-- [[Torrent Details]] - Viewing and managing individual torrents
-- [[Server Configuration]] - Controlling server-side settings from the app
-- [[Download Directories]] - Managing download directories
-- [[Settings]] - App settings overview
+- [[Adding Torrents]] - Add magnet links and torrent files from Remote or other Android apps
+- [[Torrent Details]] - Inspect and manage individual torrents
+- [[Server Configuration]] - Control server-wide settings
+- [[Download Directories]] - Manage remote download paths
+- [[Settings]] - App preferences and security
 
-### Search (Pro)
+### Search
 
-- [[Search]] - Searching for torrents using Jackett or Prowlarr
-- [[Jackett]] - Installing and configuring Jackett
-- [[Prowlarr]] - Installing and configuring Prowlarr
+- [[Search]] - Search with Jackett or Prowlarr
+- [[Jackett]] - Install and configure Jackett
+- [[Prowlarr]] - Install and configure Prowlarr
 
-### Pro Features
+### Pro
 
-- [[Pro]] - Pro features and purchasing
-- [[Multi-Server]] - Managing multiple Transmission servers
-- [[Local Engine|Local-Engine]] - Run an embedded libtorrent4j client on-device (beta)
+- [[Pro]] - One-time Pro upgrade and feature list
+- [[Multi-Server]] - Combined dashboard, multiple servers, and alternative addresses
+- [[Local Engine|Local-Engine]] - Embedded on-device torrent client (beta)
 
 ### Help
 
-- [[Troubleshooting]] - Common issues and connection debugging
-- [[Billing]] - Billing issues
-- [[Telegram Bot|Telegram-Bot]] - Buy Pro with crypto if Google Play is unavailable in your region
+- [[Troubleshooting]] - Connection errors and diagnostics
+- [[Billing]] - Google Play and purchase help
+- [[Telegram Bot|Telegram-Bot]] - Buy Pro with crypto where Google Play billing is unavailable

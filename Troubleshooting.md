@@ -24,7 +24,7 @@ The default RPC path is `/transmission/rpc`. If you changed `rpc-url` in Transmi
 
 **SSL/HTTPS issues**
 - Make sure the **Use SSL/HTTPS** toggle matches your server setup
-- If using a self-signed certificate, see the SSL section in [[Remote for Transmission]]
+- If using a self-signed certificate, see the SSL section in [[Connection Setup|Remote-for-Transmission]]
 - If using a reverse proxy, ensure it is configured to forward requests to Transmission's RPC port
 
 **Authentication errors**

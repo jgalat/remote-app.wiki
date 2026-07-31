@@ -4,11 +4,11 @@ The Settings screen provides access to all app configuration.
 
 ## Servers
 
-Manage your Transmission server connections. See [[Remote for Transmission]] for connection setup and [[Multi-Server]] for managing multiple servers (Pro).
+Manage Transmission, qBittorrent, and local connections. See [[Connection Setup|Remote-for-Transmission]] and [[Multi-Server]].
 
 ## Server Configuration
 
-Control server-side Transmission settings: speed limits, alternative speed limits, seeding rules, queue sizes, and peer discovery. See [[Server Configuration]].
+Control server-side settings such as speed limits, seeding rules, queue sizes, and peer discovery. Availability varies by client. See [[Server Configuration]].
 
 ## Directories
 
@@ -31,6 +31,8 @@ Choose the app's appearance:
 | **System** | Follow the device's system-wide dark/light setting |
 | **Dark** | Always use dark theme |
 | **Light** | Always use light theme |
+
+The same screen also lets you choose between Remote's monospace typeface and the Android system font.
 
 ## Background Notifications
 

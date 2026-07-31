@@ -1,28 +1,38 @@
-# Multi-Server (Pro)
+# Multi-Server
 
-With [[Pro]], you can connect to multiple Transmission instances and switch between them. This is useful if you run Transmission on several machines or have separate instances for different purposes.
+Remote Pro can manage multiple Transmission and qBittorrent servers.
 
-## Adding servers
+## Add servers
 
-1. Go to **Settings**
-2. Tap **Add Server**
-3. Fill in the connection details as described in [[Remote for Transmission]]
-4. Save the server
+Open **Settings > Servers > Add Server** for each instance. Every server keeps its own client type, credentials, primary address, and ordered alternative addresses.
 
-Repeat for each Transmission instance you want to manage.
+Tap the server name at the top of the torrent list to switch between a specific server and **All servers**.
 
-## Switching servers
+## All servers dashboard
 
-Tap the server name at the top of the app to switch between your configured servers. The torrent list, server configuration, and all other views update to reflect the selected server.
+The combined dashboard:
 
-## Server health
+- Merges torrents from every configured server into one sortable and filterable list
+- Shows a server badge on every torrent
+- Sends actions to the server that owns that torrent
+- Aggregates current download and upload traffic
+- Keeps reachable servers usable when another server is unavailable
+- Lists unavailable server names instead of replacing the whole dashboard with one error
 
-The app displays the connection status of each server, so you can see at a glance which servers are reachable.
+Opening a torrent action from the combined dashboard automatically scopes the action and detail screens to the correct server.
 
-## Per-server settings
+## Alternative addresses
 
-Each server maintains its own:
+Alternative addresses are additional ways to reach the same torrent service. Common setups include:
 
-- **Connection settings** - Host, port, path, authentication (see [[Remote for Transmission]])
-- **[[Server Configuration]]** - Speed limits, seeding rules, queue sizes, peer discovery
-- **[[Download Directories]]** - Per-server directories in addition to global directories
+- LAN IP, VPN hostname, and a public reverse proxy
+- VPN hostname with direct LAN IP and internal DNS alternatives
+- HTTPS and direct-IP routes for different networks
+
+Remote tries addresses in their listed order, remembers the address that last succeeded, and cycles through the list after timeouts, network failures, or selected gateway errors. Authentication failures are returned immediately.
+
+Save the server, then use **Connection addresses > Add address**. Each address has its own host, port, path, HTTPS setting, and connection test. Authentication is shared by every address. Use the alternative-address menu to edit, make primary, or remove it.
+
+## Editing and removing
+
+Open **Settings > Servers**, then tap a server to change its connection details. Removing a server removes its saved connection from Remote; it does not alter torrents or settings on the server itself.

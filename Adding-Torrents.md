@@ -1,6 +1,6 @@
 # Adding Torrents
 
-Torrents can be added to Transmission through the app using magnet links, torrent files, or by sharing content from other Android apps.
+Torrents can be added to Transmission, qBittorrent, or the local engine using magnet links, torrent files, or Android share intents.
 
 ## From within the app
 
@@ -18,17 +18,17 @@ Tap the torrent file picker to browse for a `.torrent` file on your device. When
 
 | Option | Description |
 |---|---|
-| **Download Path** | Choose where to save the downloaded files. Tap to select from your saved [[Download Directories]]. If no directory is selected, Transmission uses its default download location. |
+| **Download Path** | Choose a saved [[Download Directories\|download directory]]. Local-engine downloads use app-managed storage. |
 | **Start Automatically** | When enabled, the torrent starts downloading immediately after being added. When disabled, the torrent is added in a stopped state. |
 
 ## From other apps (Android intents)
 
 The app registers as a handler for magnet links and torrent files. This means you can:
 
-- Tap a **magnet link** in a browser or other app and choose "Remote for Transmission" to open it
-- Open a `.torrent` **file** from a file manager or browser download and choose "Remote for Transmission"
+- Tap a **magnet link** in another app and choose **Remote**
+- Open a `.torrent` **file** and choose **Remote**
 
-The Add Torrent screen will open with the magnet link or torrent file pre-filled. You can still select a download path and toggle auto-start before adding.
+The Add Torrent screen opens with the magnet or torrent file filled in. You can still choose the other add options before continuing.
 
 ## From search results (Pro)
 

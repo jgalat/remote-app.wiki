@@ -1,6 +1,6 @@
 # Search (Pro)
 
-Search lets you find and add torrents directly from within the app. It requires a [[Jackett]] or [[Prowlarr]] instance running alongside your Transmission server. This is a [[Pro]] feature.
+Search finds torrents through your own [[Jackett]] or [[Prowlarr]] endpoint and hands the selected magnet to the active Transmission, qBittorrent, or local server. This is a [[Pro]] feature.
 
 ## Setup
 
@@ -23,7 +23,7 @@ Search lets you find and add torrents directly from within the app. It requires 
 
 Open the search screen from the app and enter your query. Results are returned from all configured indexers in your Jackett or Prowlarr instance. Each result shows the torrent name, size, seeders, and leechers.
 
-Tap a result to add it as a torrent to Transmission, using the same options as [[Adding Torrents]] (download path, auto-start).
+Tap a result to open [[Adding Torrents]] with the magnet filled in. Download path and start behavior remain available.
 
 ## Jackett vs Prowlarr
 

@@ -1,6 +1,6 @@
 # Transmission
 
-[Transmission](https://transmissionbt.com/) is a lightweight, cross-platform BitTorrent client. Remote for Transmission connects to the Transmission daemon via its RPC interface.
+[Transmission](https://transmissionbt.com/) is a lightweight, cross-platform BitTorrent client. Remote connects to the Transmission daemon via its RPC interface.
 
 ## Installation
 

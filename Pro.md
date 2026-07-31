@@ -1,24 +1,25 @@
 # Pro
 
-Remote for Transmission Pro unlocks additional features on top of the free version.
+Remote Pro is a **one-time purchase** that adds power-user features to the full single-server remote.
 
-## Pro features
+## Included
 
 | Feature | Description |
 |---|---|
-| **[[Multi-Server]]** | Connect to and manage multiple Transmission instances |
-| **[[Search]]** | Search for torrents using Jackett or Prowlarr integration |
-| **[[Local Engine\|Local-Engine]]** _(beta)_ | Run an embedded libtorrent4j BitTorrent client inside the app — no remote server required |
-| **Config Backup** | Back up and restore your app configuration |
+| **[[Multi-Server]]** | Add multiple Transmission and qBittorrent servers and combine their torrents in one dashboard |
+| **Connection addresses** | Keep ordered LAN, VPN, and reverse-proxy routes with automatic failover |
+| **[[Search]]** | Search through Jackett or Prowlarr |
+| **Configuration backup** | Export and restore connections, preferences, directories, and search |
+| **[[Local Engine\|Local-Engine]]** _(beta)_ | Run an embedded libtorrent4j client and open, share, or export completed files |
 
 ## Purchasing
 
-Pro can be purchased through the **Google Play Store**. From within the app, go to **Settings > Pro** to find the upgrade option.
+Use **Settings > Pro** to purchase through Google Play. The displayed Play price is a one-time charge, not a subscription.
 
-### Alternative: Telegram bot (for region-locked users)
+### Telegram option
 
-If Google Play is unavailable or disabled in your region, you can buy Pro with crypto via the [[Telegram Bot|Telegram-Bot]] at the same $2 USD price. The bot — [@remote_for_transmission_bot](https://t.me/remote_for_transmission_bot) — accepts USDC/USDT on low-fee chains (Base, Arbitrum, Polygon, etc.) and delivers a Google Play promo code you redeem on the Play Store. See the [[Telegram Bot|Telegram-Bot]] page for details.
+If Google Play billing is unavailable in your region, the [[Telegram Bot|Telegram-Bot]] can sell a $2 crypto payment that delivers a Google Play promo code. The existing bot handle remains [@remote_for_transmission_bot](https://t.me/remote_for_transmission_bot).
 
-## Restoring purchases
+## Restoring
 
-Google Play purchases are tied to your Google account. If you reinstall the app or switch devices, the purchase is restored automatically. Purchases made via promo code from the [[Telegram Bot|Telegram-Bot]] are also tied to the Google account that redeemed the code, and restore the same way.
+Google Play purchases and redeemed promo codes are tied to the Google account that completed or redeemed them. Use **Restore purchase** after reinstalling or changing devices.

@@ -1,61 +1,58 @@
-# Remote for Transmission
+# Connection Setup
+
+This page keeps its original `Remote-for-Transmission` URL so existing links continue to work. Remote now supports both Transmission and qBittorrent.
 
 ## Installation
 
 ### Google Play
 
-The app is available on the [Google Play Store](https://play.google.com/store/apps/details?id=ar.jg.remote).
+Install the app from the [Google Play Store](https://play.google.com/store/apps/details?id=ar.jg.remote).
 
 ### Building from source
-
-Clone the repository and build a development version:
 
 ```bash
 git clone https://github.com/jgalat/remote-app.git
 cd remote-app
-npm install
-npm run build:android:development
+pnpm install
+pnpm build:android:development
 ```
 
-## Connecting to your server
+## Connect a server
 
-After installing the app, you need to configure a connection to your Transmission instance. Go to **Settings** and tap **Add Server**.
+Open **Settings > Servers > Add Server**, then choose **Transmission** or **qBittorrent**.
 
-### Connection fields
+| Field | Description | Transmission default | qBittorrent default |
+|---|---|---|---|
+| **Name** | Display name, up to 16 characters | Required | Required |
+| **Host / IP address** | Hostname, domain, or IP of the server | Required | Required |
+| **Port** | Web or RPC port | `9091` | `8080` |
+| **Path** | API path | `/transmission/rpc` | Empty |
+| **SSL/HTTPS** | Use HTTPS for the connection | Off | Off |
+| **Authentication** | Send the configured username and password | Off | Off |
+| **Connection addresses** | Ordered LAN, VPN, or public routes to the same server | One primary | Multiple with Pro |
 
-| Field | Description | Default |
-|---|---|---|
-| **NAME** | A display name for this server (max 16 characters) | _(required)_ |
-| **HOST / IP ADDRESS** | Hostname, domain, or IP address of the machine running Transmission | _(required)_ |
-| **PORT** | RPC port | `9091` |
-| **PATH** | Path to the RPC endpoint | `/transmission/rpc` |
-| **USE SSL/HTTPS** | Enable for HTTPS connections. When toggled on, the port field is cleared (use 443 or your custom HTTPS port) | Off |
-| **AUTHENTICATION** | Enable if your Transmission instance requires a username and password | Off |
-| **USERNAME** | RPC username | _(visible when authentication is enabled)_ |
-| **PASSWORD** | RPC password | _(visible when authentication is enabled)_ |
+Multiple addresses are useful when the same server is reachable through LAN, VPN, and reverse-proxy routes. Authentication is shared. Remote remembers the last successful address and retries network failures and selected gateway errors in list order; it does not hide invalid credentials by retrying them elsewhere.
 
-### Testing the connection
+## Test the connection
 
-Tap **Test Connection** to verify your settings before saving. The test will report one of:
+Tap **Test Primary Address** before saving. A successful result confirms that Remote can authenticate and call the selected client API. After saving, open any row under **Connection addresses** to edit and test it independently.
 
-- **Connected** - The app successfully connected to Transmission
-- **HTTP Error** - The server returned an error status (check host, port, and path)
-- **Unexpected response** - The server responded but it does not appear to be a Transmission RPC endpoint (check the path)
-- **Transmission Error** - Connected to Transmission but it returned an error (check authentication credentials)
-- **Error** - Could not reach the server (check network connectivity, hostname, and port)
+Common failures include:
 
-See [[Troubleshooting]] for help resolving connection issues.
+- **HTTP Error** - The endpoint returned an error status
+- **Invalid credentials** - Transmission or qBittorrent rejected authentication
+- **Unexpected response** - The URL reaches a service, but not the expected API
+- **Timeout or network error** - The device could not reach the endpoint
 
-### SSL with user-installed certificates
+See [[Troubleshooting]] for specific fixes.
 
-The app supports HTTPS connections using certificates signed by a user-installed Certificate Authority (CA). Requirements:
+## HTTPS with a user-installed CA
 
-- The root CA must be installed on the Android device as a trusted CA certificate
-- The server certificate must be signed by the installed root CA (not self-signed in isolation)
-- The server certificate must include Subject Alternative Name (SAN) entries matching the hostname or IP address used to connect
+Remote supports HTTPS certificates signed by a CA installed by the Android user. The certificate must contain a Subject Alternative Name matching the hostname or IP used in the connection.
 
 ## Next steps
 
-- [[Adding Torrents]] - Learn how to add torrents
-- [[Server Configuration]] - Configure Transmission settings from the app
-- [[Pro]] - Unlock multi-server support and torrent search
+- [[Adding Torrents]]
+- [[Multi-Server]]
+- [[Server Configuration]]
+- [[Pro]]
