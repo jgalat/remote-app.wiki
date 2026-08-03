@@ -2,8 +2,6 @@
 
 **Remote** is an Android torrent manager for your own [Transmission](https://transmissionbt.com/) and [qBittorrent](https://www.qbittorrent.org/) servers. Connections go directly from the app to the services you configure; a Remote account is not required.
 
-The app is still listed on Google Play as **Remote for Transmission** while the broader **Remote — Torrent Manager** name rolls out.
-
 ## Pages
 
 ### Getting started

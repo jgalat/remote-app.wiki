@@ -17,7 +17,7 @@ The combined dashboard:
 - Sends actions to the server that owns that torrent
 - Aggregates current download and upload traffic
 - Keeps reachable servers usable when another server is unavailable
-- Lists unavailable server names instead of replacing the whole dashboard with one error
+- Shows a compact online-server count while keeping available servers usable
 
 Opening a torrent action from the combined dashboard automatically scopes the action and detail screens to the correct server.
 
