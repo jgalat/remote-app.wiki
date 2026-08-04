@@ -8,7 +8,7 @@ This is a [[Pro]] feature and is currently in **beta**.
 
 ## What it is
 
-When you add a "Local" server, the app spins up an in-process libtorrent4j session and exposes it through the same `TorrentClient` interface used for [[Transmission]] and [[qBittorrent|Multi-Server]] adapters. From the rest of the app's perspective (torrent list, [[Torrent Details]], [[Server Configuration]], notifications, [[Search]]), the local engine looks like just another server.
+When you add a "Local" server, the app spins up an in-process libtorrent4j session and exposes it through the same `TorrentClient` interface used for [[Transmission]] and [[qBittorrent]] adapters. From the rest of the app's perspective (torrent list, [[Torrent Details]], [[Server Configuration]], notifications, [[Search]]), the local engine looks like just another server.
 
 Key properties:
 
@@ -86,7 +86,7 @@ Most actions in [[Torrent Details]] and the multi-select sheet behave identicall
 
 ## Background notifications
 
-When [[Settings#background-notifications|Background Notifications]] is on, completed-torrent notifications fire for the local server too. Because the engine runs in-process, this works without polling a remote RPC endpoint.
+When [[Background Notifications|Settings#background-notifications]] is on, completed-torrent notifications fire for the local server too. Because the engine runs in-process, this works without polling a remote RPC endpoint.
 
 ## Limitations
 

@@ -18,7 +18,7 @@ Tap the torrent file picker to browse for a `.torrent` file on your device. When
 
 | Option | Description |
 |---|---|
-| **Download Path** | Choose a saved [[Download Directories\|download directory]]. Local-engine downloads use app-managed storage. |
+| **Download Path** | Choose a saved [[download directory\|Download-Directories]]. Local-engine downloads use app-managed storage. |
 | **Start Automatically** | When enabled, the torrent starts downloading immediately after being added. When disabled, the torrent is added in a stopped state. |
 
 ## From other apps (Android intents)
